@@ -9,3 +9,5 @@ vite.log
 
 tests/.tmp/
 .vercel
+.env*
+!.env.example
